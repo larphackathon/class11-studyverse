@@ -1,0 +1,2 @@
+# Same bytes on every computer, because sw.js holds a hash of the files
+* -text

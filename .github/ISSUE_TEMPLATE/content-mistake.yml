@@ -1,0 +1,21 @@
+name: Content mistake
+description: A wrong answer, formula, meaning or explanation
+title: "[Mistake] "
+body:
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Subject
+      options: [Physics, Chemistry, Biology, Computer Science, Mathematics, English, Nepali]
+    validations: { required: true }
+  - type: input
+    id: topic
+    attributes: { label: Topic and part, placeholder: "Gravitation, Escape velocity" }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: What is wrong? }
+    validations: { required: true }
+  - type: textarea
+    id: right
+    attributes: { label: "What should it say, and how do you know?", placeholder: "Book name and page, or your working" }

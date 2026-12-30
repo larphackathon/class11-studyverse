@@ -1,0 +1,12 @@
+name: Something does not work
+description: A page, button or experiment misbehaves
+title: "[Bug] "
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What did you do, and what happened?" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: Phone or computer, and browser, placeholder: "Android 13, Chrome" }
+    validations: { required: true }
