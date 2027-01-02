@@ -1059,3 +1059,9 @@ a.vid { align-items: center; box-shadow: inset 0 0 0 1px var(--line); } .vbox a.
 .pw-more > summary { min-height: 2.9rem; display: flex; align-items: center; }
 .head.unit { flex-wrap: wrap; } .head.unit > div:first-child { flex: 1 1 12rem; } .head.unit > .hd-b { flex: 1 0 100%; }
 [data-theme=light] .a-green { --at: #0b6b3f; } @media (prefers-color-scheme: light) { :root:not([data-theme=dark]) .a-green { --at: #0b6b3f; } }
+
+/* ---------- physics: easy words and copy-ready diagrams ---------- */
+.ez { margin: .7rem 0 1rem; padding: 0 1rem; border-radius: .9rem; background: var(--tip-b); } .ez > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-weight: 800; color: var(--tip); }
+.ez[open] { padding-bottom: .8rem; } .ez h4 { margin: .7rem 0 .2rem; color: var(--tip); } .ez p { margin: 0 0 .4rem; } .ez ul { margin: 0; padding-left: 1.2rem; } .ez li { margin: .25rem 0; line-height: 1.7; } .ez-f > li:first-child { font-weight: 700; }
+.ez-d { max-width: 34rem; } .ez-d figure, .ez-d figure:has(.plot) { margin: .3rem 0 .6rem; background: #fff; border: 1.5px solid #9aa3c4; border-radius: .6rem; } .ez-d figure figcaption, .ez-d figure:has(.plot) figcaption { color: #222946; }
+.ez-d .plot { background: #fff; --ink: #161a2e; --key: #0b57b8; --formula: #7428b8; --example: #087443; --mistake: #b3261e; } .ez-d .gm { stroke: #dfe5f3; } .ez-d .gM { stroke: #b9c4de; }

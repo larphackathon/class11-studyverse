@@ -1,6 +1,6 @@
 /* Made by tests/make-sw.js: do not edit by hand. Once the site has been opened online, this keeps a copy of every file,
    so it keeps working with no internet. A new version replaces the old copy on the next visit. */
-const V = 'neb11-12e24a37325b';
+const V = 'neb11-9eb95297b5b3';
 const FILES = [
   "./",
   "css/style.css",
@@ -71,6 +71,7 @@ const FILES = [
   "data/optics.js",
   "data/order.js",
   "data/paper-pool.js",
+  "data/physics-easy.js",
   "data/posters.js",
   "data/practicals.js",
   "data/projects.js",
